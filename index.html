@@ -35,8 +35,8 @@
   <link rel="preload" href="fonts/instrument-serif.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="fonts/instrument-serif-italic.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="fonts/geist-mono.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="styles.css?v=1.5.2">
-  <script src="site.js?v=1.5.2"></script>
+  <link rel="stylesheet" href="styles.css?v=1.6.0">
+  <script src="site.js?v=1.6.0"></script>
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -66,7 +66,8 @@
         <a href="#connected">Connected</a>
         <a href="#together">Groups</a>
         <a href="#pages">Pages</a>
-        <a href="#formats">Formats <span class="new new--nav">New</span></a>
+        <a href="#databases">Databases <span class="new new--nav">New</span></a>
+        <a href="#formats">Formats</a>
         <a href="#claude">Claude</a>
         <a href="#privacy">Privacy</a>
         <a href="#install">Install</a>
@@ -453,6 +454,80 @@
               <source srcset="media/pages/cards-light.png" media="(prefers-color-scheme: light)">
               <img src="media/pages/cards-dark.png" width="1216" height="792" loading="lazy" alt="Further down the “Launch week” page: the task board’s To do, In progress and Review columns as a live card, and below it a calendar card with today’s events">
             </picture>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="claude" id="databases" aria-labelledby="databases-title">
+      <div class="wrap">
+        <header class="section-head section-head--split">
+          <div>
+            <p class="eyebrow reveal"><span class="new">New</span> Databases in Pages</p>
+            <h2 class="display reveal" id="databases-title">Tables that add up, right inside your page.</h2>
+          </div>
+          <p class="section-lede claude__lede reveal">Type “/database” and get a table with real columns — numbers, dates, durations, choices, formulas — that you can also see as a board, a calendar or a chart. Work hours, reading lists, expenses: it adds them up, and every row is a page of its own.</p>
+        </header>
+
+        <article class="mod mod--a claude__mod" aria-labelledby="db-table-title">
+          <div class="mod__media mod__media--shot reveal">
+            <picture>
+              <source srcset="media/pages/db-table-light.png" media="(prefers-color-scheme: light)">
+              <img src="media/pages/db-table-dark.png" width="1216" height="792" loading="lazy" alt="A “Work hours” database in a page: a table of five days with date, hours, project and amount, a totals row reading 35 hours and €1,400.00, and tabs for This week, By project, Hours per week and Calendar">
+            </picture>
+          </div>
+          <div class="mod__copy reveal">
+            <p class="mod__kicker">Columns that know what they hold</p>
+            <h3 class="mod__title" id="db-table-title">Start from a template, add a formula, get the total.</h3>
+            <p>Pick a template — work hours, reading list, habits, study plan, expenses, job applications or bug tracker — or start empty. A formula column like start, end and break gives the hours; a totals row sums them.</p>
+            <ul class="points">
+              <li><strong>Typed columns</strong> — text, numbers with €, % or duration, dates and times, choices, status, checkboxes, links to anything in OmniDesk, and relations and rollups between databases</li>
+              <li><strong>Formulas in your language</strong> — 92 functions, in English or German (SUM or SUMME)</li>
+              <li><strong>Every row is a page</strong> — open it for properties on top and notes, cards and checklists below</li>
+              <li><strong>Show it elsewhere</strong> — a linked view in another page has its own filter and sort</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="mod mod--b claude__mod" aria-labelledby="db-views-title">
+          <div class="mod__copy reveal">
+            <p class="mod__kicker">One table, many views</p>
+            <h3 class="mod__title" id="db-views-title">Switch between table, board, calendar and chart.</h3>
+            <p>Each tab keeps its own filter, sort, grouping and visible columns. Drag a card to another column to change its value.</p>
+            <ul class="points">
+              <li><strong>Table, board, list, gallery</strong> — edit cells in place with the keyboard, like a spreadsheet</li>
+              <li><strong>Calendar</strong> — by any date column; drag an entry to another day</li>
+              <li><strong>Chart</strong> — bars, lines or pies of a sum per week or per project, and copy it onto a slide</li>
+              <li><strong>Filters and totals</strong> — and/or rules, several sorts, and a totals row per column</li>
+            </ul>
+          </div>
+          <div class="mod__media mod__media--shot reveal">
+            <picture>
+              <source srcset="media/pages/db-board-light.png" media="(prefers-color-scheme: light)">
+              <img src="media/pages/db-board-dark.png" width="1216" height="792" loading="lazy" alt="The same “Work hours” database as a board grouped by project: Project A with three cards and Project B with two, each card showing its date, times, hours and amount">
+            </picture>
+          </div>
+        </article>
+
+        <article class="mod mod--a claude__mod" aria-labelledby="db-files-title">
+          <div class="mod__media mod__media--shot reveal">
+            <picture>
+              <source srcset="media/pages/db-chart-light.png" media="(prefers-color-scheme: light)">
+              <img src="media/pages/db-chart-dark.png" width="1216" height="792" loading="lazy" alt="The “Hours per week” chart view of the Work hours database: a bar showing 35 hours for the week, with Bar, Line, Pie and Donut buttons and a Copy as chart button">
+            </picture>
+          </div>
+          <div class="mod__copy reveal">
+            <p class="mod__kicker">Excel in, Excel out</p>
+            <h3 class="mod__title" id="db-files-title">Bring your spreadsheets. Take them back.</h3>
+            <p>Import an Excel sheet, a Numbers file, a CSV or a table you pasted — you see a preview and can fix the column types first. Export a view or the whole database whenever you like.</p>
+            <ul class="points">
+              <li><strong>Excel (.xlsx)</strong> — import with types detected from the cell formats; export with real Excel formulas where possible and a totals row</li>
+              <li><strong>Numbers, CSV, Markdown</strong> — Numbers on a Mac with Numbers installed; CSV both ways; Markdown tables out</li>
+              <li><strong>Nothing silently lost</strong> — a short report says what was kept as text, and an import has Undo</li>
+              <li><strong>Files are only read</strong> — no macros, no links followed; oversized or damaged files are refused</li>
+              <li><strong>In a group</strong> — members edit the same table live, cell by cell. Update everyone to 1.6: once anyone opens the group with 1.6, members still on 1.5 can’t edit its pages, and pages with a database may not open for them</li>
+              <li><strong>With Claude</strong> — ask it to make a database, add rows or total a column; it only fills empty cells of your rows and never deletes</li>
+            </ul>
           </div>
         </article>
       </div>
